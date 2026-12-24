@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Báo Lớp - The Class Chronicle</title>
+    <style>
+        /* Kiểu báo đơn giản */
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f1e8;
+            color: #222;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px double #333;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .header h1 {
+            font-size: 40px;
+            margin: 5px 0;
+            letter-spacing: 1px;
+        }
+        .header p {
+            margin: 0;
+            font-style: italic;
+        }
+        .main {
+            display: flex;
+            gap: 20px;
+        }
+        .articles {
+            flex: 2;
+        }
+        .sidebar {
+            flex: 1;
+            background: #fff;
+            padding: 15px;
+            border: 1px solid #ccc;
+        }
+        .article {
+            margin-bottom: 25px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 15px;
+        }
+        .article h2 {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+        .byline {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        .sidebar h3 {
+            border-bottom: 2px solid #333;
+            padding-bottom: 5px;
+        }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 13px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Phần đầu trang báo -->
+    <div class="header">
+        <h1>BÁO LỚP CHÚNG TA</h1>
+        <p>Số 12 • Tháng 12 năm 2026</p>
+        <p>"Tin tức của lớp, do chính các bạn viết"</p>
+    </div>
+
+    <div class="main">
+        <!-- Các bài viết chính -->
+        <div class="articles">
+
+            <!-- Bài chính -->
+            <div class="article">
+                <h2>Lớp 12C10 bắt đầu ôn thi đại học</h2>
+                <p class="byline">Tác giả: Đỗ Lê Minh Tâm | Ngày 20/12/2026</p>
+                <p>Bước sang tháng 12, không khí ôn thi ở lớp 12C10 cũng trở nên sôi nổi hơn. Các bạn bắt đầu dành nhiều thời gian cho việc chuẩn bị kỳ thi tốt nghiệp THPT và xét tuyển đại học. Để việc học đỡ bị dồn vào phút cuối, cô Dương Thị Hương đã lên lịch ôn tập cho từng môn.</p>
+                <p>Trong lớp, nhiều bạn dự định xét tuyển theo các tổ hợp A, B và D; một số bạn còn đăng ký học thêm ở ngoài trường. Minh Tâm chia sẻ: “Mình cố gắng học một chút mỗi ngày, chứ để sát kỳ thi mới học thì chắc sẽ áp lực lắm”.</p>
+                <p>Bên cạnh chuyện học, cô Hương cũng dặn cả lớp chú ý giữ gìn sức khỏe và đừng thức quá khuya. Các bạn còn lập một nhóm ôn tập trực tuyến để gửi đề, trao đổi cách giải và hỗ trợ nhau khi gặp câu khó.</p>
+            </div>
+
+            <!-- Bài thứ hai -->
+            <div class="article">
+                <h2>Hoạt động cuối cấp của 12C10</h2>
+                <p class="byline">Tác giả: Trần Long Vịnh | Ngày 18/12/2026</p>
+                <p>Dù vẫn đang bận ôn thi, học sinh lớp 12C10 cũng bắt đầu bàn về những hoạt động cuối cùng của thời học sinh. Ban cán sự lớp đã tổ chức họp để thống nhất kế hoạch chụp ảnh kỷ yếu và buổi liên hoan cuối khóa.</p>
+                <p>Long Vịnh cho biết: “Chúng mình muốn lưu lại vài kỷ niệm thật vui trước khi mỗi người đi một hướng”. Ngoài việc chuẩn bị kỷ yếu, cả lớp còn quyên góp sách vở đã qua sử dụng để gửi tặng các em khóa dưới.</p>
+                <p>Cô Dương Thị Hương đồng tình với những hoạt động của lớp. Tuy vậy, cô cũng nhắc các bạn sắp xếp thời gian hợp lý để việc chuẩn bị kỷ niệm không ảnh hưởng đến lịch học.</p>
+            </div>
+
+            <!-- Bài thứ ba -->
+            <div class="article">
+                <h2>Định hướng nghề nghiệp cho học sinh lớp 12</h2>
+                <p class="byline">Tác giả: Nguyễn Thành Luân | Ngày 15/12/2026</p>
+                <p>Tuần trước, học sinh khối 12 có dịp tham gia một buổi tư vấn hướng nghiệp do nhà trường tổ chức. Đại diện một số trường đại học và doanh nghiệp đã giới thiệu về các ngành học cũng như công việc trong từng lĩnh vực.</p>
+                <p>Sau buổi chia sẻ, nhiều học sinh 12C10 chú ý hơn đến các ngành như công nghệ thông tin, kinh tế và y dược. Thành Luân nói rằng buổi tư vấn giúp bạn hiểu rõ hơn về ngành học mà mình đang cân nhắc.</p>
+                <p>Theo cô Hương, trước khi đưa ra quyết định, mỗi bạn nên tìm hiểu cẩn thận thông tin tuyển sinh, xem xét khả năng và sở thích của bản thân, đồng thời trao đổi thêm với gia đình.</p>
+            </div>
+
+        </div>
+
+        <!-- Cột bên phải -->
+        <div class="sidebar">
+            <h3>Tin nhanh</h3>
+            <p><strong>Lịch ôn thi:</strong> Lớp 12C10 ôn tập tăng cường từ 27/12.</p>
+            <p><strong>Nghỉ Tết:</strong> Trường nghỉ từ 25/12 đến 3/1.</p>
+            <p><strong>Kỷ yếu:</strong> Hạn đăng ký chụp ảnh kỷ yếu trước 10/1.</p>
+            <hr>
+            <h3>Thời tiết hôm nay</h3>
+            <p>Trời mát, có mây. Nhiệt độ khoảng 18°C. Rất thích hợp để ở trong lớp học bài!</p>
+        </div>
+    </div>
+
+    <!-- Phần cuối trang -->
+    <footer>
+        <p>Báo Lớp Chúng Ta do các bạn lớp 12C10 thực hiện. Các bài viết dùng cho bài tập ở trường.</p>
+        <p>Giáo viên hướng dẫn: Cô Dương Thị Hương • Liên hệ: baolop@truong.edu</p>
+    </footer>
+
+</body>
+</html>
